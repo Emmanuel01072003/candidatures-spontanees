@@ -1,6 +1,6 @@
 ---
 name: candidatures-spontanees
-description: Mène une campagne de recherche d'emploi complète pour une personne, à partir de son CV. Produit des CV compatibles ATS, postule aux offres en ligne, trouve des centaines d'entreprises dont l'email est publié sur leur site, puis envoie depuis son Gmail un mail personnalisé avec CV et lettre de motivation au nom de chaque entreprise. Inclut le suivi CSV, les rejets, les réponses et un rapport final. À utiliser dès que l'utilisateur veut « postuler partout », envoyer des candidatures spontanées en masse (« 300 mails », « fais 200 de plus »), lancer ou reprendre une campagne pour lui ou pour quelqu'un d'autre, rendre un CV lisible par les ATS ou relancer une campagne existante, même s'il ne dit pas « skill ».
+description: Mène une campagne de recherche d'emploi complète pour une personne, à partir de son CV. Produit des CV compatibles ATS, postule aux offres en ligne, trouve des centaines d'entreprises dont l'email est publié sur leur site, puis envoie depuis son Gmail un mail personnalisé avec CV et lettre de motivation au nom de chaque entreprise. Commence toujours par un questionnaire à cocher (situation, diplôme, compétences, lot). Inclut le suivi CSV, les rejets, les réponses et un rapport final. À utiliser dès que l'utilisateur veut « postuler partout », envoyer des candidatures spontanées en masse (« 300 mails », « fais 200 de plus »), lancer ou reprendre une campagne pour lui ou pour quelqu'un d'autre, rendre un CV lisible par les ATS ou relancer une campagne existante, même s'il ne dit pas « skill ».
 ---
 
 # Campagne de candidatures (offres en ligne + candidatures spontanées par email)
@@ -66,6 +66,18 @@ Pour **reprendre** une campagne existante, lire d'abord `A_FAIRE.txt` et les deu
 
 ## Étapes
 
+### 0. Questionnaire (à chaque activation, avant tout le reste)
+
+Dès que la skill est activée, que ce soit pour une nouvelle campagne, une reprise ou un nouveau lot, poser le questionnaire à cocher de `references/questionnaire.md` avec l'outil AskUserQuestion. Il couvre :
+- la situation : diplôme, autorisation de travail, disponibilité, permis ;
+- la recherche : contrats, mobilité, langues, prétentions ;
+- les compétences, une case par compétence du CV ;
+- le lot : nombre, secteurs, compte d'envoi, zone.
+
+Ne rien générer ni envoyer avant les réponses. Les noter dans `profil.json > questionnaire`. Seules les compétences cochées sont utilisées dans les CV, les lettres et les mails.
+
+Pourquoi à chaque fois : la situation change entre deux lots (diplôme délivré ou non, score de langue, ville). Une information périmée serait répétée dans des centaines de candidatures.
+
 ### 1. Profil et CV ATS
 
 1. Lire le CV d'origine (PDF ou image).
@@ -75,7 +87,7 @@ Pour **reprendre** une campagne existante, lire d'abord `A_FAIRE.txt` et les deu
    - Chaque variante a son titre, son résumé, ses arguments de mail et de lettre, et son ordre de compétences.
    - `h_aspire` liste les noms d'entreprises qui prennent « de » et non « d' » (par exemple un nom commençant par un h aspiré).
    - `vocabulaire` relie des mots des offres aux compétences **réelles** du CV.
-4. **Faire valider les compétences dès le début**, avant de générer quoi que ce soit.
+4. **Faire valider les compétences dès le début** (vague 3 du questionnaire), avant de générer quoi que ce soit.
    - Montrer à l'utilisateur la liste complète tirée du CV : logiciels, langages, matériels, méthodes, normes, savoir-faire, langues.
    - Lui demander : « La personne maîtrise-t-elle bien tout cela ? Y a-t-il des compétences réelles à ajouter ? »
    - Ne garder dans `cv > competences` et `vocabulaire` que ce qui est confirmé, et ajouter les compétences confirmées qui manquaient au CV d'origine.

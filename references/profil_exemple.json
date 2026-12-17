@@ -9,12 +9,19 @@
   "telephone": "06 00 00 00 00",
   "email": "alex.exemple@example.com",
   "linkedin": "linkedin.com/in/alex-exemple",
-  "h_aspire": ["Hautes", "Hamon"],
+  "h_aspire": [
+    "Hautes",
+    "Hamon"
+  ],
   "exclure": [],
   "cv_par_entreprise": true,
-  "reponses_formulaires": {"_note": "À demander à la personne avant la 1re candidature en ligne (permis, véhicule, autorisation de travail, disponibilité, mobilité, prétentions…). Ne jamais deviner."},
+  "reponses_formulaires": {
+    "_note": "À demander à la personne avant la 1re candidature en ligne (permis, véhicule, autorisation de travail, disponibilité, mobilité, prétentions…). Ne jamais deviner."
+  },
   "tri": {
-    "variantes_prioritaires": ["STRUCTURE"],
+    "variantes_prioritaires": [
+      "STRUCTURE"
+    ],
     "categories_faibles": "négoce|nettoyage|location"
   },
   "variantes": {
@@ -28,7 +35,12 @@
       "arg_mail": "Pendant mon stage chez BET Fictif, j'ai dimensionné des éléments en béton armé selon les Eurocodes et produit les notes de calcul associées. J'utilise Robot Structural Analysis et AutoCAD.",
       "arg_lettre": "Pendant mon stage de fin d'études chez BET Fictif, j'ai dimensionné poutres, poteaux et dalles en béton armé selon les Eurocodes, puis rédigé les notes de calcul remises au bureau de contrôle. Ma formation m'a aussi donné une bonne pratique de Robot Structural Analysis.",
       "pourquoi": "Je souhaite mettre ma rigueur au service de vos équipes : produire des calculs fiables et des notes claires pour les chantiers.",
-      "ordre_competences": ["CALC", "CAO", "NORM", "LANG"]
+      "ordre_competences": [
+        "CALC",
+        "CAO",
+        "NORM",
+        "LANG"
+      ]
     },
     "TRAVAUX": {
       "poste": "d'ingénieur travaux",
@@ -39,7 +51,12 @@
       "arg_mail": "Lors de mon stage chez Constructions Fictives, j'ai suivi un chantier de logements en gros œuvre : planning, réunions de chantier et suivi des sous-traitants.",
       "arg_lettre": "Lors de mon stage chez Constructions Fictives, j'ai suivi un chantier de logements en gros œuvre : préparation du planning, animation des réunions de chantier et suivi des sous-traitants.",
       "pourquoi": "Je souhaite rejoindre vos équipes travaux pour mener des chantiers dans les délais et la sécurité.",
-      "ordre_competences": ["NORM", "CAO", "CALC", "LANG"]
+      "ordre_competences": [
+        "NORM",
+        "CAO",
+        "CALC",
+        "LANG"
+      ]
     }
   },
   "mail": {
@@ -56,31 +73,120 @@
     "formule": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
   },
   "vocabulaire": [
-    ["robot|structural", "Robot Structural Analysis"],
-    ["eurocode", "Eurocodes"],
-    ["b[ée]ton", "béton armé"],
-    ["autocad|dessin", "AutoCAD"],
-    ["chantier|travaux", "suivi de chantier"]
+    [
+      "robot|structural",
+      "Robot Structural Analysis"
+    ],
+    [
+      "eurocode",
+      "Eurocodes"
+    ],
+    [
+      "b[ée]ton",
+      "béton armé"
+    ],
+    [
+      "autocad|dessin",
+      "AutoCAD"
+    ],
+    [
+      "chantier|travaux",
+      "suivi de chantier"
+    ]
   ],
   "cv": {
     "experiences": [
-      {"entreprise": "BET Fictif", "poste": "Stagiaire ingénieur structure", "dates": "Mars 2026 – Août 2026",
-       "puces": ["Dimensionnement d'éléments en béton armé selon les Eurocodes ; rédaction des notes de calcul."]},
-      {"entreprise": "Constructions Fictives", "poste": "Stagiaire travaux", "dates": "Juin 2025 – Août 2025",
-       "puces": ["Suivi d'un chantier de logements en gros œuvre : planning, réunions de chantier, sous-traitants."]}
+      {
+        "entreprise": "BET Fictif",
+        "poste": "Stagiaire ingénieur structure",
+        "dates": "Mars 2026 – Août 2026",
+        "puces": [
+          "Dimensionnement d'éléments en béton armé selon les Eurocodes ; rédaction des notes de calcul."
+        ]
+      },
+      {
+        "entreprise": "Constructions Fictives",
+        "poste": "Stagiaire travaux",
+        "dates": "Juin 2025 – Août 2025",
+        "puces": [
+          "Suivi d'un chantier de logements en gros œuvre : planning, réunions de chantier, sous-traitants."
+        ]
+      }
     ],
     "competences": {
-      "CALC": ["Calcul de structures", "Robot Structural Analysis, béton armé, charpente acier"],
-      "NORM": ["Normes", "Eurocodes 0, 1, 2 et 3"],
-      "CAO": ["Dessin", "AutoCAD, Revit"],
-      "LANG": ["Bureautique", "Excel, MS Project"]
+      "CALC": [
+        "Calcul de structures",
+        "Robot Structural Analysis, béton armé, charpente acier"
+      ],
+      "NORM": [
+        "Normes",
+        "Eurocodes 0, 1, 2 et 3"
+      ],
+      "CAO": [
+        "Dessin",
+        "AutoCAD, Revit"
+      ],
+      "LANG": [
+        "Bureautique",
+        "Excel, MS Project"
+      ]
     },
     "titre_projets": "Projets d'école",
-    "projets": [{"titre": "Structure", "texte": "dimensionnement d'une passerelle piétonne en acier"}],
+    "projets": [
+      {
+        "titre": "Structure",
+        "texte": "dimensionnement d'une passerelle piétonne en acier"
+      }
+    ],
     "formation": [
-      {"ecole": "École d'ingénieurs Fictive, Lyon", "diplome": "Diplôme d'ingénieur – génie civil", "dates": "2023 – 2026", "detail": "Option structures"}
+      {
+        "ecole": "École d'ingénieurs Fictive, Lyon",
+        "diplome": "Diplôme d'ingénieur – génie civil",
+        "dates": "2023 – 2026",
+        "detail": "Option structures"
+      }
     ],
     "titre_divers": "Langues et activités",
-    "divers": [["Langues", "français (natif), anglais (B2)"], ["Activités", "basket en club"]]
+    "divers": [
+      [
+        "Langues",
+        "français (natif), anglais (B2)"
+      ],
+      [
+        "Activités",
+        "basket en club"
+      ]
+    ]
+  },
+  "questionnaire": {
+    "_note": "Rempli par le questionnaire de départ (references/questionnaire.md), à chaque activation.",
+    "date": "2026-01-01",
+    "diplome": "Diplôme délivré",
+    "travail_fr": "Oui, sans restriction",
+    "dispo": "Immédiatement",
+    "permis": "Permis B et véhicule",
+    "contrats": [
+      "CDI",
+      "CDD"
+    ],
+    "mobilite": "France entière",
+    "anglais": "Intermédiaire (B1-B2)",
+    "pretentions": "Selon la grille de l'entreprise",
+    "competences_confirmees": [
+      "Robot Structural Analysis",
+      "Eurocodes 2 et 3",
+      "AutoCAD",
+      "Revit"
+    ],
+    "competences_retirees": [],
+    "competences_ajoutees": [],
+    "lot": {
+      "nombre": 150,
+      "secteurs": [
+        "bureaux d'études structure"
+      ],
+      "compte": "Gmail",
+      "zone": "France entière"
+    }
   }
 }
