@@ -1,0 +1,86 @@
+{
+  "_note": "Personne FICTIVE. Copier dans le dossier de campagne sous le nom profil.json et tout remplacer avec les infos du CV d'origine. N'inventer aucune expérience, compétence ou date. Toute phrase ajoutée (mobilité, disponibilité, type de contrat) se fait confirmer par la personne.",
+  "prenom": "Alex",
+  "nom": "Exemple",
+  "slug": "Alex_Exemple",
+  "ville": "Lyon (69)",
+  "ville_lettre": "Lyon",
+  "mobilite": "Mobile France entière",
+  "telephone": "06 00 00 00 00",
+  "email": "alex.exemple@example.com",
+  "linkedin": "linkedin.com/in/alex-exemple",
+  "h_aspire": ["Hautes", "Hamon"],
+  "exclure": [],
+  "cv_par_entreprise": true,
+  "reponses_formulaires": {"_note": "À demander à la personne avant la 1re candidature en ligne (permis, véhicule, autorisation de travail, disponibilité, mobilité, prétentions…). Ne jamais deviner."},
+  "tri": {
+    "variantes_prioritaires": ["STRUCTURE"],
+    "categories_faibles": "négoce|nettoyage|location"
+  },
+  "variantes": {
+    "STRUCTURE": {
+      "poste": "d'ingénieur calcul de structures",
+      "objet_mail": "Candidature – Ingénieur calcul de structures – Jeune diplômé",
+      "objet_lettre": "Candidature pour un poste d'ingénieur calcul de structures (CDI ou CDD)",
+      "mots_titre": "calcul|structure|dimensionnement",
+      "titre_cv": "Ingénieur calcul de structures",
+      "profil_cv": "Ingénieur génie civil diplômé (2026), spécialisé en calcul de structures béton et acier. Stage de fin d'études en bureau d'études structure. Pratique de Robot Structural Analysis et des Eurocodes. Je recherche un poste d'ingénieur structure en CDI ou CDD.",
+      "arg_mail": "Pendant mon stage chez BET Fictif, j'ai dimensionné des éléments en béton armé selon les Eurocodes et produit les notes de calcul associées. J'utilise Robot Structural Analysis et AutoCAD.",
+      "arg_lettre": "Pendant mon stage de fin d'études chez BET Fictif, j'ai dimensionné poutres, poteaux et dalles en béton armé selon les Eurocodes, puis rédigé les notes de calcul remises au bureau de contrôle. Ma formation m'a aussi donné une bonne pratique de Robot Structural Analysis.",
+      "pourquoi": "Je souhaite mettre ma rigueur au service de vos équipes : produire des calculs fiables et des notes claires pour les chantiers.",
+      "ordre_competences": ["CALC", "CAO", "NORM", "LANG"]
+    },
+    "TRAVAUX": {
+      "poste": "d'ingénieur travaux",
+      "objet_mail": "Candidature – Ingénieur travaux – Jeune diplômé",
+      "mots_titre": "travaux|chantier|conducteur",
+      "titre_cv": "Ingénieur travaux – génie civil",
+      "profil_cv": "Ingénieur génie civil diplômé (2026), avec une expérience de chantier en gros œuvre. Je recherche un poste d'ingénieur travaux en CDI ou CDD.",
+      "arg_mail": "Lors de mon stage chez Constructions Fictives, j'ai suivi un chantier de logements en gros œuvre : planning, réunions de chantier et suivi des sous-traitants.",
+      "arg_lettre": "Lors de mon stage chez Constructions Fictives, j'ai suivi un chantier de logements en gros œuvre : préparation du planning, animation des réunions de chantier et suivi des sous-traitants.",
+      "pourquoi": "Je souhaite rejoindre vos équipes travaux pour mener des chantiers dans les délais et la sécurité.",
+      "ordre_competences": ["NORM", "CAO", "CALC", "LANG"]
+    }
+  },
+  "mail": {
+    "intro": "Jeune ingénieur génie civil diplômé en 2026, je vous propose ma candidature pour un poste",
+    "dispo": "Disponible immédiatement, en CDI comme en CDD, et mobile dans toute la France, je serais heureux d'échanger avec vous lors d'un entretien. Vous trouverez ci-joint mon CV et ma lettre de motivation.",
+    "formule": "Je vous remercie de votre attention et vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+    "signature": "Alex Exemple\nIngénieur génie civil – 2026\n06 00 00 00 00 • alex.exemple@example.com"
+  },
+  "lettre": {
+    "intro": "Jeune ingénieur génie civil diplômé en 2026, je vous propose ma candidature pour",
+    "lien_offre": "Votre offre met l'accent sur {MOTS} : ce sont précisément des compétences que j'ai mises en œuvre en stage et en projet.",
+    "lien_entreprise": "Vos domaines d'intervention ({MOTS}) correspondent directement à ce que j'ai pratiqué en stage et en projet.",
+    "dispo": "Rigoureux et à l'aise en équipe, je suis disponible immédiatement, en CDI comme en CDD, et mobile dans toute la France. Je serais heureux de vous exposer ma motivation lors d'un entretien.",
+    "formule": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+  },
+  "vocabulaire": [
+    ["robot|structural", "Robot Structural Analysis"],
+    ["eurocode", "Eurocodes"],
+    ["b[ée]ton", "béton armé"],
+    ["autocad|dessin", "AutoCAD"],
+    ["chantier|travaux", "suivi de chantier"]
+  ],
+  "cv": {
+    "experiences": [
+      {"entreprise": "BET Fictif", "poste": "Stagiaire ingénieur structure", "dates": "Mars 2026 – Août 2026",
+       "puces": ["Dimensionnement d'éléments en béton armé selon les Eurocodes ; rédaction des notes de calcul."]},
+      {"entreprise": "Constructions Fictives", "poste": "Stagiaire travaux", "dates": "Juin 2025 – Août 2025",
+       "puces": ["Suivi d'un chantier de logements en gros œuvre : planning, réunions de chantier, sous-traitants."]}
+    ],
+    "competences": {
+      "CALC": ["Calcul de structures", "Robot Structural Analysis, béton armé, charpente acier"],
+      "NORM": ["Normes", "Eurocodes 0, 1, 2 et 3"],
+      "CAO": ["Dessin", "AutoCAD, Revit"],
+      "LANG": ["Bureautique", "Excel, MS Project"]
+    },
+    "titre_projets": "Projets d'école",
+    "projets": [{"titre": "Structure", "texte": "dimensionnement d'une passerelle piétonne en acier"}],
+    "formation": [
+      {"ecole": "École d'ingénieurs Fictive, Lyon", "diplome": "Diplôme d'ingénieur – génie civil", "dates": "2023 – 2026", "detail": "Option structures"}
+    ],
+    "titre_divers": "Langues et activités",
+    "divers": [["Langues", "français (natif), anglais (B2)"], ["Activités", "basket en club"]]
+  }
+}
