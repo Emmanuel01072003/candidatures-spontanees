@@ -71,7 +71,7 @@ Pour **reprendre** une campagne existante, lire d'abord `A_FAIRE.txt` et les deu
 Dès que la skill est activée, que ce soit pour une nouvelle campagne, une reprise ou un nouveau lot, poser le questionnaire à cocher de `references/questionnaire.md` avec l'outil AskUserQuestion. Il couvre :
 - la situation : diplôme, autorisation de travail, disponibilité, permis ;
 - la recherche : contrats, mobilité, langues, prétentions ;
-- les compétences, une case par compétence du CV ;
+- les compétences : une case pour chaque compétence du CV, mais aussi pour presque toutes celles que sa formation (programme officiel de l'école), ses stages et les métiers visés impliquent, car le CV n'en montre qu'une partie ;
 - le lot : nombre, secteurs, compte d'envoi, zone.
 
 Ne rien générer ni envoyer avant les réponses. Les noter dans `profil.json > questionnaire`. Seules les compétences cochées sont utilisées dans les CV, les lettres et les mails.

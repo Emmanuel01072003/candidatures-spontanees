@@ -45,14 +45,33 @@ Si l'utilisateur ne connaît pas une réponse, il la demande à la personne : ne
 
 ## Vague 3 – Compétences (choix multiples, autant d'appels que nécessaire)
 
-1. Extraire du CV **toutes** les compétences : logiciels, langages, matériels, méthodes, normes, savoir-faire, langues, certifications.
-2. Les grouper par catégorie (CAO, Programmation, Normes, Qualité…), 4 compétences au plus par question. Découper une grosse catégorie en plusieurs questions.
-3. Chaque question : « Quelles compétences <catégorie> <Prénom> maîtrise-t-il vraiment, au point d'en parler en entretien ? » avec `multiSelect: true`.
-4. Une case **non cochée** est retirée de `cv > competences`, de `vocabulaire` et des arguments de mail et de lettre.
-   Ce qui est écrit en « Autre » est ajouté, s'il est réel.
-5. Terminer par : « Y a-t-il des compétences réelles qui ne sont pas sur le CV ? » (Non / Oui → les écrire en « Autre »).
+Le CV ne contient souvent qu'une partie de ce que la personne sait faire. Or chaque CV et chaque lettre sont adaptés à l'entreprise : plus la liste de compétences **confirmées** est complète, mieux chaque candidature colle à l'entreprise. Il faut donc proposer presque toutes les compétences que sa formation et son métier impliquent, et pas seulement celles du CV.
 
-Pourquoi : chaque compétence retenue sera mise en avant dans des centaines de candidatures adaptées. Une compétence douteuse ressortirait en entretien.
+### Construire le catalogue (avant de poser les questions)
+
+1. **Du CV** : toutes les compétences écrites (logiciels, langages, matériels, méthodes, normes, savoir-faire, langues, certifications).
+2. **De la formation** : le programme officiel de son école et de sa spécialité, ouvert sur le site de l'école (maquette pédagogique, fiche RNCP, plaquette). Chercher avec le nom de l'école et de la spécialité, **jamais avec le nom de la personne**. Relever les cours, les outils enseignés, les méthodes et les normes au programme.
+3. **Des métiers visés** : pour chaque variante (famille de postes), les compétences que les offres d'emploi de ce métier demandent le plus souvent (outils, méthodes, normes, réglementation, savoir-être techniques).
+4. **De ses expériences** : ce que ses stages et projets impliquent sans l'écrire, par exemple un stage en usine agroalimentaire implique souvent HACCP, BPF, 5S, analyse de dérives et rédaction de modes opératoires.
+5. Retirer les doublons et grouper par catégorie (Logiciels, Programmation, Méthodes, Normes et réglementation, Matériels et procédés, Qualité, Sécurité, Gestion de projet, Langues…). Viser 40 à 80 compétences, selon le métier.
+
+### Poser les questions
+
+1. 4 compétences au plus par question, 4 questions par appel. Enchaîner les appels jusqu'à couvrir tout le catalogue, en commençant par les catégories les plus utiles aux variantes.
+2. Chaque question : « Parmi ces compétences <catégorie>, lesquelles <Prénom> a-t-il vraiment pratiquées (cours avec projet, stage, travail) et pourrait expliquer en entretien ? » avec `multiSelect: true`.
+3. Dans la description de chaque option, préciser son origine : « sur le CV », « au programme de l'école », « demandée dans les offres » ou « liée à son stage chez X ». L'utilisateur sait ainsi ce qui est nouveau.
+4. Une case **non cochée** n'est utilisée nulle part : ni CV, ni lettre, ni mail, ni `vocabulaire`. Une compétence du CV non cochée est retirée.
+5. Terminer par deux questions :
+   - « Y a-t-il des compétences réelles qui manquent encore ? » (Non / Oui, à écrire en « Autre ») ;
+   - « Parmi les compétences cochées, lesquelles sont seulement des notions ? » (choix multiple sur les nouvelles ; « Aucune »). Les notions vont dans le CV avec « (notions) » et ne sont jamais mises en avant dans une lettre.
+
+Pourquoi : chaque compétence retenue sera mise en avant dans des centaines de candidatures adaptées, et une compétence non maîtrisée ressortirait en entretien. À l'inverse, une compétence réelle oubliée prive la personne des entreprises qui la cherchent.
+
+### Utiliser le catalogue confirmé
+
+- Ajouter les compétences confirmées absentes du CV dans `cv > competences`, à leur place dans la bonne catégorie.
+- Relier chacune aux mots des offres dans `vocabulaire`, pour que `gen_cv.py` et `gen_lm.py` la mettent en avant quand l'activité de l'entreprise (`categorie`) s'y rapporte.
+- Signaler dans le rapport les compétences ajoutées au CV d'origine.
 
 ## Vague 4 – Ce lot (4 questions)
 
@@ -70,7 +89,7 @@ Pourquoi : chaque compétence retenue sera mise en avant dans des centaines de c
   "date": "AAAA-MM-JJ",
   "diplome": "...", "travail_fr": "...", "dispo": "...", "permis": "...",
   "contrats": ["CDI", "CDD"], "mobilite": "...", "anglais": "...", "pretentions": "...",
-  "competences_confirmees": ["..."], "competences_retirees": ["..."], "competences_ajoutees": ["..."],
+  "competences_confirmees": ["..."], "competences_retirees": ["..."], "competences_ajoutees": ["..."], "competences_notions": ["..."],
   "lot": {"nombre": 150, "secteurs": ["..."], "compte": "...", "zone": "..."}
 }
 ```
